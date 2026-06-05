@@ -1,0 +1,6 @@
+{
+  "name": "SupportSense AI",
+  "description": "AI customer support engine featuring query classification, FAQ RAG matching, high-confidence auto-answers, and smart human handoff with an Auto-Knowledge Builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
